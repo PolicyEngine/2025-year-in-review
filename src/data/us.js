@@ -137,15 +137,6 @@ export const usHighlights = [
     size: "medium",
   },
   {
-    tag: "Funding",
-    title: "Pritzker Children's Initiative Grant",
-    description:
-      "Grant supports building a child poverty dashboard, expanding TANF and childcare subsidy modeling to all 50 states.",
-    link: "https://policyengine.org/us/research/pritzker-childrens-initiative-grant",
-    linkText: "Read more",
-    size: "medium",
-  },
-  {
     tag: "Partnership",
     title: "USC Research Collaboration",
     description:
@@ -325,12 +316,6 @@ export const usPartners = [
     name: "Federal Reserve Bank of Atlanta",
     description: "MOU for Policy Rules Database validation.",
     link: "https://policyengine.org/us/research/policyengine-atlanta-fed-mou-prd",
-  },
-  {
-    name: "Pritzker Children's Initiative",
-    description:
-      "Funding research on child tax credit and family benefit policy impacts.",
-    link: "https://pritzkerchildrensinitiative.org",
   },
   {
     name: "Arnold Ventures",
